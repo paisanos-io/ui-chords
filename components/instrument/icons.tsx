@@ -32,6 +32,22 @@ function ClockIcon() {
   )
 }
 
+function ArrowLeftIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" {...stroke}>
+      <path d="M19 12H5M11 6l-6 6 6 6" />
+    </svg>
+  )
+}
+
+function LoopIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" {...stroke}>
+      <path d="M17 3l3 3-3 3M4 11V10a4 4 0 0 1 4-4h12M7 21l-3-3 3-3M20 13v1a4 4 0 0 1-4 4H4" />
+    </svg>
+  )
+}
+
 function PlusIcon() {
   return (
     <svg viewBox="0 0 24 24" aria-hidden="true" {...stroke} strokeWidth={3.2}>
@@ -108,4 +124,4 @@ function DownloadIcon() {
   )
 }
 
-export { ClockIcon, DownloadIcon, KeyIcon, MagnetIcon, MinusIcon, PlayIcon, PlusIcon, RecordIcon, StopIcon, TrashIcon, UndoIcon, WaveIcon }
+export { ArrowLeftIcon, ClockIcon, DownloadIcon, KeyIcon, LoopIcon, MagnetIcon, MinusIcon, PlayIcon, PlusIcon, RecordIcon, StopIcon, TrashIcon, UndoIcon, WaveIcon }
